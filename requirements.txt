@@ -1,0 +1,4 @@
+# Python 3.10 or newer, Windows.
+# Tkinter, ctypes, and winsound ship with the official CPython installer.
+# There are no third-party packages. Start Lightning Dodge.bat still runs:
+#   py -3 -m pip install -r requirements.txt
