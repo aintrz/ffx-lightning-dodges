@@ -1,6 +1,4 @@
 
-# ffx-lightning-dodges
-A Windows helper for the Thunder Plains lightning-dodge quest in Final Fantasy X / X-2 HD Remaster on PC.
 =======
 # FFX Lightning Dodge
 
