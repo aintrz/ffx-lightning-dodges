@@ -1,5 +1,4 @@
 
-=======
 # FFX Lightning Dodge
 
 A Windows helper for the Thunder Plains lightning-dodge quest in **Final Fantasy X / X-2 HD Remaster** on PC.
@@ -102,5 +101,6 @@ That checks the flash model, the key event layout, and a real screen copy agains
 Design notes, thread split, and the flash state machine are in [architecture.md](architecture.md).
 
 Idea by aintrz
+
 Developed and coded by grok's xai
->>>>>>> 0aaf41c (Inital Commit)
+
